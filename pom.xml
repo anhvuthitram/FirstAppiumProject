@@ -24,8 +24,9 @@
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
-            <version>4.0.0</version> <!-- or another version that fits your needs -->
+            <version>4.19.0</version> <!-- or another version that fits your needs -->
         </dependency>
+
     </dependencies>
 
 </project>
